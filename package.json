@@ -102,5 +102,8 @@
     "bracketSpacing": false,
     "trailingComma": "es5",
     "printWidth": 120
+  },
+  "optionalDependencies": {
+    "outline-client": "github:BerXiu/outline-client#0f3fcbcaf79fe286bc2b487c0c730574e29ade35"
   }
 }
